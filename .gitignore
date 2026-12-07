@@ -1,0 +1,11 @@
+# Local test / browser profiles
+.chrome-profile/
+.preview/
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# Dependencies (this project uses local vendored libraries)
+node_modules/
